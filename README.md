@@ -1,4 +1,7 @@
 # CreativeCodingFinal_Hangman
+
+https://github.com/user-attachments/assets/bb75a5f9-4e93-4156-a70d-26610d7bb667
+
 ## About This Project
 
 This project is a reconstruction of the popular game Hangman, made in Unity.
